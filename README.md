@@ -4,9 +4,9 @@ Sistema de estudos de **Nutrição Animal / Digestibilidade Aparente**, criado a
 
 ## Online
 
-**https://helderamonguss.github.io/nutri-digestibilidade/**
+**https://nutri-estudos-helder21.vercel.app**
 
-Resumo para impressão: **https://helderamonguss.github.io/nutri-digestibilidade/resumo.html**
+Resumo para impressão: **https://nutri-estudos-helder21.vercel.app/resumo.html**
 
 ## Como abrir
 
